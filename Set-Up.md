@@ -1,0 +1,1 @@
+This page contains information on how to fork the repository as well as instructions on how to pull, commit, push and create pull requests.
